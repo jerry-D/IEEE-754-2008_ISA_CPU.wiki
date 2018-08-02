@@ -1,0 +1,5 @@
+Implemented Correctly Rounded Trig Functions (integer input in degrees)
+     sind
+     cosd
+     tand
+     cotd
