@@ -1,0 +1,57 @@
+Non-Exceptional Predicates
+    isSignMinus
+    isNormal   
+    isFinite   
+    isZero     
+    isSubnormal
+    isInfinite 
+    isNaN      
+    isSignaling
+    isCanonical
+    IF (SignMinus) GOTO: <label>                                              
+    IF (Normal) GOTO: <label>                                                 
+    IF (Finite) GOTO: <label>                                                 
+    IF (Zero) GOTO: <label>                                                   
+    IF (Subnormal) GOTO: <label>                                              
+    IF (Infinite) GOTO: <label>                                               
+    IF (NaN) GOTO: <label>                                                    
+    IF (Signaling) GOTO: <label>                                              
+    IF (Canonical) GOTO: <label>      
+    IF NOT(SignMinus) GOTO: <label>                                           
+    IF NOT(Normal) GOTO: <label>                                              
+    IF NOT(Finite) GOTO: <label>                                              
+    IF NOT(Zero) GOTO: <label>                                                
+    IF NOT(Subnormal) GOTO: <label>                                           
+    IF NOT(Infinite) GOTO: <label>                                            
+    IF NOT(NaN)  GOTO: <label>                                                
+    IF NOT(Signaling) GOTO: <label>                                           
+    IF NOT(Canonical) GOTO: <label>                                           
+    IF (SignMinus) GOSUB: <label>                                             
+    IF (Normal) GOSUB: <label>                                                
+    IF (Finite) GOSUB: <label>                                                
+    IF (Zero) GOSUB: <label>                                                  
+    IF (Subnormal) GOSUB: <label>                                             
+    IF (Infinite) GOSUB: <label>                                              
+    IF (NaN) GOSUB: <label>                                                   
+    IF (Signaling) GOSUB: <label>                                             
+    IF (Canonical) GOSUB: <label>                                             
+    IF NOT(SignMinus) GOSUB: <label>                                          
+    IF NOT(Normal) GOSUB: <label>                                             
+    IF NOT(Finite) GOSUB: <label>                                             
+    IF NOT(Zero) GOSUB: <label>                                               
+    IF NOT(Subnormal) GOSUB: <label>                                          
+    IF NOT(Infinite) GOSUB: <label>                                           
+    IF NOT(NaN)  GOSUB: <label>                                               
+    IF NOT(Signaling) GOSUB: <label>                                          
+    IF NOT(Canonical) GOSUB: <label>                                          
+    radix 
+    totalOrder                            
+    IF (totalOrder) GOTO: <label>         
+    IF NOT(totalOrder) GOTO: <label>      
+    IF (totalOrder) GOSUB: <label>                     
+    IF NOT(totalOrder) GOSUB: <label>                  
+    totalOrderMag                                                         
+    IF (totalOrderMag) GOTO: <label>                   
+    IF NOT(totalOrderMag) GOTO: <label>                
+    IF (totalOrderMag) GOSUB: <label>                  
+    IF NOT(totalOrderMag) GOSUB: <label>               
