@@ -1,0 +1,6 @@
+Implemented (but not required) Correctly Rounded Functions
+     exp 
+     log 
+     pown
+     pow 
+     powr
