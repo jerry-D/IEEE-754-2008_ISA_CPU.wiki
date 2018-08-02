@@ -1,0 +1,11 @@
+Operations on Flag Subsets
+    lowerFlags                             
+    raiseFlags                             
+    testFlags                              
+    testSavedFlags                         
+    restoreFlags                           
+    saveAllFlags()                         
+    IF (aFlagRaised) GOTO: <label>              
+    IF NOT(aFlagRaised) GOTO: <label>           
+    IF (aFlagRaised) GOSUB: <label>             
+    IF NOT(aFlagRaised) GOSUB: <label>          
