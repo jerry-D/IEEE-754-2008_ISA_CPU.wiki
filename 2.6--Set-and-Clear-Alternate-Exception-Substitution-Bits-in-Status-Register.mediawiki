@@ -1,0 +1,11 @@
+Set and Clear Alternate Exception Substitution Bits in Status Register
+     setSubsInexact         
+     clearSubsInexact       
+     setSubssubsUnderflow      
+     clearSubssubsUnderflow    
+     setSubsOverflow           
+     clearSubsOverflow         
+     setSubsDivByZero         
+     clearSubsDivByZero        
+     setSubsInvalid            
+     clearSubsInvalid          
