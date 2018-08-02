@@ -1,0 +1,27 @@
+Computational Signaling Operations
+    compareSignalingEqual                                       
+    compareQuietEqual              
+    compareSignalingNotEqual       
+    compareQuietNotEqual           
+    compareSignalingGreater        
+    compareQuietGreater            
+    compareSignalingGreaterEqual   
+    compareQuietGreaterEqual       
+    compareSignalingLess           
+    compareQuietLess               
+    compareSignalingLessEqual      
+    compareQuietLessEqual          
+    compareSignalingNotGreater     
+    compareQuietNotGreater         
+    compareSignalingLessUnordered  
+    compareQuietLessUnordered      
+    compareSignalingNotLess        
+    compareQuietNotLess            
+    compareSignalingGreaterUnordered
+    compareQuietGreaterUnordered    
+    compareQuietUnordered             
+    compareQuietOrdered                                                    
+    IF (compareTrue) GOTO: <label>    
+    IF NOT(compareTrue) GOTO: <label> 
+    IF (compareTrue) GOSUB: <label>   
+    IF NOT(compareTrue) GOSUB: <label>
