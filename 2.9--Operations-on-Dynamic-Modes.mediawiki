@@ -1,0 +1,10 @@
+Operations on Dynamic Modes
+     getBinaryRoundingDirection()         
+     setBinaryRoundingDirection(NEAREST)  
+     setBinaryRoundingDirection(POSITIVE) 
+     setBinaryRoundingDirection(NEGATIVE) 
+     setBinaryRoundingDirection(AWAY)     
+     setBinaryRoundingDirection(ZERO)     
+     saveModes()                          
+     restoreModes(ub:savedModes)          
+     defaultModes()                       
