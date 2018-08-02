@@ -1,0 +1,25 @@
+Integer and Logical Operators
+    AND
+    OR
+    XOR
+    SHIFT
+    ADD
+    SUB
+    MUL
+    DIV
+    MAX
+    MIN
+    BSET
+    BCLR
+    ENDI
+    COMPARE 
+    enableInt               ;1 clock
+    disableInt              ;1 clock
+    setV                    ;1 clock
+    clearV                  ;1 clock
+    setN                    ;1 clock
+    clearN                  ;1 clock
+    setC                    ;1 clock
+    clearC                  ;1 clock
+    setZ                    ;1 clock
+    clearZ                  ;1 clock       
